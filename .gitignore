@@ -1,0 +1,32 @@
+# Project dependencies and configurations
+node_modules/
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Hardhat/Blockchain
+/blockchain/artifacts/
+/blockchain/cache/
+/blockchain/typechain/
+/blockchain/typechain-types/
+
+# Frontend builds
+/frontend/dist/
+/frontend/build/
+
+# IDE/System
+.DS_Store
+.vscode/
+
+# Agent/Gemini Metadata (DO NOT COMMIT)
+/annotations/
+/brain/
+/browser_recordings/
+/conversations/
+/html_artifacts/
+/knowledge/
+/prompting/
+/scratch/
+installation_id
+mcp_config.json
